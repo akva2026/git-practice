@@ -1,1 +1,1 @@
-# My Git practice project
+# My Git practice project (edited on GitHub)
