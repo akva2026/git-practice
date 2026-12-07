@@ -1,0 +1,3 @@
+Idea 1: Add more tests
+Idea 2: Improve README
+Idea 3: Learn git rebase deeper
